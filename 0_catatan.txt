@@ -1,0 +1,35 @@
+===== Catatan Golang =====
+
+## Install di WSL
+wget https://go.dev/dl/go1.27.3.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go 
+sudo tar -C /usr/local -xzf go1.27.3.linux-amd64.tar.gz
+echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc
+source ~/.bashrc
+go version
+
+## Extension
+go | microsoft
+
+klik kanan, Go to Definition
+klik kanan, peek, peek definition
+
+## Buat Project
+mkdir nama_folder
+cd nama_folder
+code . [buka vs code]
+{ngoding seperti biasa}
+go mod init nama {inisialisasi project}
+
+
+## jalankan kode
+go run nama_file
+go build 				[build project menjadi executable]
+go build -o nama_lain 	[build dengan nama lain]
+./nama_file 			[eksekusi hasil build]
+
+
+
+
+
+
