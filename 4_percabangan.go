@@ -3,6 +3,7 @@
 // persimpangan jalan dengan rambu
 // if terpisah, jika semua kondisi benar maka jalankan kodenya di dalam {...}
 // else if, satu blok yang jalan
+// digunakan untuk kondisi yang berbeda-beda atau rentang yang rumit
 
 // Operator Pembanding
 // hasilnya selalu bool (true atau false)
