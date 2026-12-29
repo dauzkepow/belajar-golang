@@ -63,6 +63,7 @@ func main() {
 }
 */
 
+/*
 // kumpulkan bilangan genap
 package main
 
@@ -78,4 +79,50 @@ func main() {
 	}
 
 	fmt.Println(genap, len(genap))
+}
+*/
+
+/*
+// Latihan-1
+package main
+
+import "fmt"
+
+func main() {
+	s := []int{}
+	s = append(s, 1, 2)
+	s = append(s, 3)
+	fmt.Println(s, len(s))
+}
+*/
+
+/*
+// Latihan-2
+package main
+
+import "fmt"
+
+func main() {
+	angka := []int{5, 12, 8, 20, 3}
+	var besar []int
+
+	for _, n := range angka {
+		if n > 7 {
+			besar = append(besar, n)
+		}
+	}
+
+	fmt.Println(besar) //12,8,20
+}
+*/
+
+// Latihan-3
+package main
+
+import "fmt"
+
+func main() {
+	s := []int{1, 2, 3}
+	fmt.Println(s[2])
+	fmt.Println(s[3])
 }
