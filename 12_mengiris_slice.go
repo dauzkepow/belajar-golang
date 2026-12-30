@@ -119,5 +119,5 @@ func main() {
 
 	a := []int{1, 2, 3}
 	b := append(a[:1], 99)
-	fmt.Println(a, b)
+	fmt.Println(a, b) // [1 99 3] [1 99]
 }
